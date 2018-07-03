@@ -1,0 +1,1 @@
+* When Go 1.11 support is added, drop the vendor of `go/types`
